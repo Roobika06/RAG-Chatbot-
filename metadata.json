@@ -1,0 +1,6 @@
+{
+  "name": "Folio — Document RAG Assistant",
+  "description": "Upload and index your own PDF, Markdown, and text documents to ask grounded questions with semantic vector retrieval and inline source citations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
